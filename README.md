@@ -42,9 +42,11 @@ Consulta el [artículo de ejemplo](articulos/bienvenidos-al-blog/index.md) y su 
 
 ## 3. Sube a GitHub
 
-Puedes crear y editar los archivos desde GitHub en una rama, o un fork si no tienes permisos. Para hacerlo desde tu equipo, usa una copia del repositorio:
+Puedes crear y editar los archivos desde GitHub en una rama, o un fork si no tienes permisos. Para hacerlo desde tu equipo, usa una copia del repositorio [cloudnativemoquegua/cnm-blog](https://github.com/cloudnativemoquegua/cnm-blog):
 
 ```bash
+git clone https://github.com/cloudnativemoquegua/cnm-blog.git
+cd cnm-blog
 git switch -c articulo/mi-articulo
 cp -R plantillas/articulo articulos/mi-articulo
 # Escribe el artículo antes de continuar.

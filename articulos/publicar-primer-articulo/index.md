@@ -1,7 +1,7 @@
 ---
-title: "Cómo publicar tu primer artículo en Cloud Native Perú"
+title: "Cómo publicar tu primer artículo en Cloud Native Moquegua"
 description: "Cuatro pasos para preparar un artículo, subirlo a GitHub y enviarlo a revisión."
-author: "Cloud Native Perú"
+author: "Cloud Native Moquegua"
 date: "2026-10-01"
 status: draft
 tags: [Comunidad, GitHub]
@@ -26,10 +26,10 @@ Puedes editar los archivos desde GitHub en una rama o un fork. Desde tu equipo, 
 
 ## 4. Envía a revisión
 
-Abre un pull request hacia `main` en `cloudnativelima/blog`. GitHub valida el formato y el equipo revisa el contenido. Una vez aprobado, se cambia a `status: published` y se integra.
+Abre un pull request hacia `main` en `cnm-blog`. GitHub valida el formato y el equipo revisa el contenido. Una vez aprobado, se cambia a `status: published` y se integra.
 
 Después hay que reconstruir y desplegar la web para verlo publicado; ese paso todavía no es automático. Para corregirlo más adelante, conserva la carpeta y envía otro PR.
 
 ## Referencia
 
-Esta guía usa únicamente el [README del blog](https://github.com/cloudnativelima/blog/blob/main/README.md).
+Esta guía usa únicamente el README del repositorio `cnm-blog`.

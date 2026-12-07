@@ -1,4 +1,4 @@
-# Publicar en el blog de Cloud Native Perú
+# Publicar en el blog de Cloud Native Moquegua
 
 ## 1. Crea la carpeta
 
@@ -57,9 +57,9 @@ git push -u origin articulo/mi-articulo
 
 ## 4. Envía a revisión
 
-Abre un pull request hacia `main` en `cloudnativelima/blog`. GitHub valida el formato y el equipo revisa el contenido. Cuando esté aprobado, se cambia a `status: published` y se integra en `main`.
+Abre un pull request hacia `main` en `cnm-blog`. GitHub valida el formato y el equipo revisa el contenido. Cuando esté aprobado, se cambia a `status: published` y se integra en `main`.
 
-**Después hay que desplegar la web para que aparezca publicado. Ese paso todavía no es automático.** La web está en otro repositorio: `cloudnativelima/cloud-native-pe`.
+**Después hay que desplegar la web para que aparezca publicado. Ese paso todavía no es automático.** La web está en otro repositorio: `cnm-platform`.
 
 Para corregir un artículo, conserva su carpeta y envía otro PR.
 

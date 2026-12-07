@@ -1,7 +1,7 @@
 ---
-title: "Escribe tu primer artículo en Cloud Native Perú"
+title: "Escribe tu primer artículo en Cloud Native Moquegua"
 description: "Una guía para publicar, con ejemplos de código, avisos e imágenes que puedes reutilizar."
-author: "Equipo Cloud Native Perú"
+author: "Equipo Cloud Native Moquegua"
 date: "2026-10-01"
 status: published
 tags: [Comunidad, Guía]
@@ -10,7 +10,7 @@ cover: "./imagenes/ecosistema-cloud-native.png"
 Comparte un problema que resolviste, un laboratorio o una idea que ayude a otras personas. Esta guía muestra cómo preparar tu artículo y cómo se verá en el blog.
 
 > [!NOTE]
-> La plantilla y las instrucciones de publicación están en el [repositorio del blog](https://github.com/cloudnativelima/blog). Cada artículo reúne su texto, imágenes y ejemplos en una sola carpeta.
+> La plantilla y las instrucciones de publicación están en el repositorio del blog (`cnm-blog`). Cada artículo reúne su texto, imágenes y ejemplos en una sola carpeta.
 
 ## 1. Prepara tu artículo
 
@@ -52,7 +52,7 @@ Este ejemplo funciona con **Python 3**, sin paquetes adicionales. Guarda lo sigu
 ```python
 import json
 
-mensaje = {"comunidad": "Cloud Native Perú", "estado": "ok"}
+mensaje = {"comunidad": "Cloud Native Moquegua", "estado": "ok"}
 print(json.dumps(mensaje, ensure_ascii=False))
 ```
 
@@ -65,10 +65,10 @@ python3 ejemplos/hola.py
 Salida esperada:
 
 ```text
-{"comunidad": "Cloud Native Perú", "estado": "ok"}
+{"comunidad": "Cloud Native Moquegua", "estado": "ok"}
 ```
 
-Puedes consultar el [archivo completo del ejemplo](https://github.com/cloudnativelima/blog/blob/main/articulos/bienvenidos-al-blog/ejemplos/hola.py). En tus tutoriales, incluye los requisitos, la versión usada y los pasos de limpieza cuando crees recursos.
+Puedes consultar el archivo completo del ejemplo (`ejemplos/hola.py`). En tus tutoriales, incluye los requisitos, la versión usada y los pasos de limpieza cuando crees recursos.
 
 > [!IMPORTANT]
 > El botón copia todo el bloque. Escribe los comandos sin el prefijo `$` y deja los resultados en otro bloque para que puedan pegarse directamente.
@@ -145,7 +145,7 @@ Las pruebas automáticas validan el formato; la comprobación técnica de tu tut
 Necesitas Git y Node.js 22 o posterior. Si no tienes permiso de escritura, crea primero un **fork** en GitHub y clona tu fork. Si eres colaborador, puedes clonar el repositorio de la comunidad:
 
 ```bash
-git clone https://github.com/cloudnativelima/blog.git
+git clone <url-del-repositorio-cnm-blog>
 cd blog
 git switch -c articulo/mi-articulo
 cp -R plantillas/articulo articulos/mi-articulo
@@ -161,11 +161,11 @@ git commit -m "Añadir mi artículo"
 git push -u origin articulo/mi-articulo
 ```
 
-Abre un **pull request hacia `main` de `cloudnativelima/blog`**. El equipo revisa el contenido y, al aprobarlo, cambia el estado a `published` e integra el artículo.
+Abre un **pull request hacia `main` de `cnm-blog`**. El equipo revisa el contenido y, al aprobarlo, cambia el estado a `published` e integra el artículo.
 
 > [!IMPORTANT]
-> Integrar el artículo en GitHub no lo publica por sí solo en la web. Después se debe desplegar el repositorio `cloudnativelima/cloud-native-pe`; ese paso todavía no es automático.
+> Integrar el artículo en GitHub no lo publica por sí solo en la web. Después se debe desplegar el repositorio `cnm-platform`; ese paso todavía no es automático.
 
 Para corregir un artículo publicado, conserva su carpeta y envía otro pull request. Así mantienes la misma URL.
 
-Consulta el [README del blog](https://github.com/cloudnativelima/blog#readme) para la guía de publicación y la vista previa local.
+Consulta el README del repositorio `cnm-blog` para la guía de publicación y la vista previa local.

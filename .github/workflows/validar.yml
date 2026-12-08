@@ -1,4 +1,6 @@
-name: Validar artículos
+name: Validar y publicar artículos
+# Valida cada cambio. Un push a main ya validado avisa a cnm-platform para que
+# recompile y despliegue la web con los artículos nuevos.
 on: [pull_request, push]
 permissions:
   contents: read
@@ -13,3 +15,22 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+
+  publicar:
+    needs: validar
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisar a cnm-platform
+        env:
+          # Token fine-grained con acceso solo a cnm-platform (Contents: Read and write).
+          GH_TOKEN: ${{ secrets.PLATFORM_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Falta el secreto PLATFORM_DISPATCH_TOKEN; la web no se actualizará sola."
+            exit 1
+          fi
+          gh api repos/cloudnativemoquegua/cnm-platform/dispatches \
+            -f event_type=blog-published \
+            -f "client_payload[sha]=$GITHUB_SHA"
+          echo "Aviso enviado: la web se desplegará con el commit $GITHUB_SHA del blog."

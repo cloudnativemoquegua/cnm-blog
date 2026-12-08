@@ -61,7 +61,7 @@ git push -u origin articulo/mi-articulo
 
 Abre un pull request hacia `main` en `cnm-blog`. GitHub valida el formato y el equipo revisa el contenido. Cuando esté aprobado, se cambia a `status: published` y se integra en `main`.
 
-**Después hay que desplegar la web para que aparezca publicado. Ese paso todavía no es automático.** La web está en otro repositorio: `cnm-platform`.
+Al integrarse en `main`, la publicación es automática: GitHub valida el artículo y avisa a `cnm-platform`, que recompila y despliega la web. El artículo aparece en `blog.cloudnative-moquegua.pe` en unos minutos. Si la validación falla, no se publica nada y la web queda como estaba.
 
 Para corregir un artículo, conserva su carpeta y envía otro PR.
 
